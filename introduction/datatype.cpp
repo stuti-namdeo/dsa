@@ -12,7 +12,7 @@ int main(){
   // float q = 5.6;
   // cout << "vlaue of q " << q;
   string s1 = "hey";
-  string s2 = "stuti";
+  string s2 = "world";
   cout << s1 << " " << s2 << "\n";
   // string str;
   // getline(cin, str);
