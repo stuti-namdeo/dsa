@@ -7,10 +7,4 @@ class Student{
     float cgpa;
     vector<string> subjects;
 
-    void cgpa(){
-         
-    }
-
-
-
 };
